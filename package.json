@@ -1,0 +1,30 @@
+{
+  "name": "linear-mcp",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Production-grade MCP server connecting Claude to Linear.",
+  "type": "module",
+  "bin": {
+    "linear-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "typecheck": "echo \"typecheck: wired up when the build starts\"",
+    "lint": "echo \"lint: wired up when the build starts\"",
+    "test": "echo \"test: wired up when the build starts\"",
+    "build": "echo \"build: wired up when the build starts\""
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "linear",
+    "claude",
+    "anthropic"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

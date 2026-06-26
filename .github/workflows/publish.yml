@@ -1,0 +1,29 @@
+name: Publish to npm
+
+# Stub — wired up at the linear-mcp build (Project 2, Week 5–6).
+# Publishes the package when a version tag (v*) is pushed.
+# Requires an NPM_TOKEN secret in the repo settings.
+
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: "https://registry.npmjs.org"
+      - run: npm install
+      - run: npm run build
+      # - run: npm publish
+      #   env:
+      #     NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - run: echo "publish: enable npm publish once NPM_TOKEN is set and the package is ready"
